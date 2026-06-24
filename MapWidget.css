@@ -1,0 +1,50 @@
+/* Map Widget Specific Styles */
+.map-widget {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.map-widget-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border-color);
+  background: rgba(255, 255, 255, 0.02);
+}
+
+.map-header-icon {
+  font-size: 1.3rem;
+}
+
+.map-header-text h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  margin: 0;
+}
+
+.coordinates-text {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.map-widget-body {
+  height: 350px;
+  width: 100%;
+  position: relative;
+  background: #0d131f;
+}
+
+.map-iframe {
+  border: 0;
+  filter: invert(90%) hue-rotate(180deg) contrast(110%); /* neat dark mode filter effect for map */
+  opacity: 0.85;
+  transition: opacity 0.3s ease;
+}
+
+.map-iframe:hover {
+  opacity: 1;
+}

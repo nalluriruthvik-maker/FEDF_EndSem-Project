@@ -1,0 +1,301 @@
+/* AttractionDetails Page Specific Styles */
+.attraction-details-page {
+  width: 100%;
+}
+
+.attraction-nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.attraction-breadcrum {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.attraction-hero {
+  position: relative;
+  min-height: 45vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 80px 20px;
+  color: white;
+}
+
+.attraction-hero .hero-bg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.4) 0%, rgba(15, 23, 42, 0.9) 100%);
+  z-index: 1;
+}
+
+.attraction-hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.attr-cat-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--primary-color);
+  color: #0F172A;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.attraction-hero-name {
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.attraction-hero-loc {
+  font-size: 1.05rem;
+  color: var(--secondary-color);
+  font-weight: 500;
+}
+
+.attraction-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.attraction-meta-row .feat-rating {
+  font-size: 0.85rem;
+  padding: 4px 12px;
+}
+
+/* Info Layout Columns */
+.attraction-main-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 32px;
+  text-align: left;
+  padding-top: 24px;
+}
+
+.attr-left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.attr-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* About descriptions */
+.about-attraction-panel {
+  padding: 24px;
+}
+
+.about-attraction-panel h3 {
+  font-size: 1.2rem;
+  color: white;
+  margin-bottom: 16px;
+}
+
+.attr-intro-text {
+  font-size: 1rem;
+  font-weight: 500;
+  color: white;
+  line-height: 1.6;
+  margin-bottom: 14px;
+}
+
+.attr-detailed-text {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+/* Gallery viewer styles */
+.attraction-gallery-panel {
+  padding: 24px;
+}
+
+.attraction-gallery-panel h3 {
+  font-size: 1.2rem;
+  color: white;
+  margin-bottom: 16px;
+}
+
+.gallery-viewer {
+  height: 380px;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  margin-bottom: 12px;
+}
+
+.active-gallery-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.gallery-thumbnails {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+.gallery-thumb-item {
+  width: 80px;
+  height: 60px;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 2px solid transparent;
+  flex-shrink: 0;
+  opacity: 0.6;
+  transition: var(--transition-smooth);
+}
+
+.gallery-thumb-item:hover {
+  opacity: 0.9;
+}
+
+.gallery-thumb-item.active {
+  opacity: 1;
+  border-color: var(--primary-color);
+}
+
+.gallery-thumb-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Logistics and Facts panel */
+.logistics-panel {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.logistics-panel h3 {
+  font-size: 1.2rem;
+  color: white;
+}
+
+.logistics-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logistic-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.budget-icon {
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--warning-color);
+}
+
+.calendar-icon {
+  background: rgba(56, 189, 248, 0.1);
+  color: var(--secondary-color);
+}
+
+.logistic-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.logistic-info span {
+  font-size: 0.72rem;
+  color: var(--text-dark);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.logistic-info strong {
+  font-size: 0.98rem;
+  color: white;
+  font-weight: 600;
+}
+
+/* Nearby sightseeing styles */
+.nearby-sights-panel {
+  padding: 24px;
+}
+
+.nearby-sights-panel h3 {
+  font-size: 1.2rem;
+  color: white;
+  margin-bottom: 16px;
+}
+
+.nearby-sights-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nearby-sight-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.route-icon {
+  font-size: 0.95rem;
+}
+
+/* RESPONSIVE LAYOUT STYLING */
+@media (max-width: 992px) {
+  .attraction-main-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 576px) {
+  .attraction-hero-name {
+    font-size: 2rem;
+  }
+
+  .gallery-viewer {
+    height: 250px;
+  }
+}

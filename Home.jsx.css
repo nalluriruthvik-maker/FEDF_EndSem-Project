@@ -1,0 +1,605 @@
+/* Home Page Specific Styling */
+.home-page {
+  position: relative;
+  width: 100%;
+}
+
+/* 1. HERO SECTION */
+.hero-section {
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 100px 20px;
+  background-image: url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: white;
+}
+
+.hero-bg-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.45) 0%, rgba(15, 23, 42, 0.9) 100%);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(0, 212, 170, 0.1);
+  border: 1px solid rgba(0, 212, 170, 0.25);
+  color: var(--primary-color);
+  padding: 6px 14px;
+  border-radius: 30px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, #ffffff 30%, var(--text-muted) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  max-width: 680px;
+}
+
+/* Hero Search Bar and Suggestions */
+.hero-search-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  margin: 10px 0;
+}
+
+.hero-search-form {
+  display: flex;
+  align-items: center;
+  padding: 6px 6px 6px 20px;
+  width: 100%;
+  gap: 12px;
+  border-radius: 16px;
+}
+
+.search-bar-icon {
+  font-size: 1.25rem;
+  color: var(--text-dark);
+  flex-shrink: 0;
+}
+
+.search-bar-input {
+  background: none;
+  border: none;
+  outline: none;
+  color: white;
+  width: 100%;
+  font-size: 1rem;
+  font-family: var(--font-family);
+}
+
+.search-bar-input::placeholder {
+  color: var(--text-dark);
+}
+
+.search-bar-btn {
+  padding: 10px 24px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  flex-shrink: 0;
+}
+
+.search-suggestions-dropdown {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  width: 100%;
+  list-style: none;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 10;
+  max-height: 280px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.search-suggestions-dropdown li {
+  display: flex;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.search-suggestions-dropdown li:hover {
+  background: rgba(255, 255, 255, 0.05);
+  padding-left: 18px;
+}
+
+.suggestion-flag {
+  width: 24px;
+  height: 16px;
+  object-fit: cover;
+  border-radius: 2px;
+  margin-right: 12px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.suggestion-name {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: white;
+}
+
+.suggestion-capital {
+  font-size: 0.85rem;
+}
+
+.hero-cta-group {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+/* 2. STATS BAR */
+.stats-bar-section {
+  position: relative;
+  margin-top: -60px; /* pull stats bar over hero card */
+  z-index: 5;
+  padding: 0 24px;
+}
+
+.stats-bar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  padding: 24px 30px;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.bar-stat-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+}
+
+.bar-stat-icon {
+  font-size: 2.2rem;
+  flex-shrink: 0;
+}
+
+.bar-stat-info h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+  line-height: 1.2;
+}
+
+.bar-stat-info span {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  display: block;
+}
+
+/* 3. CATEGORIES SECTION */
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.category-card {
+  padding: 30px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.category-icon-wrapper {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+}
+
+.beach-color { background: rgba(245, 158, 11, 0.1); color: var(--warning-color); }
+.mountain-color { background: rgba(56, 189, 248, 0.1); color: var(--secondary-color); }
+.historical-color { background: rgba(167, 139, 250, 0.1); color: #C084FC; }
+.adventure-color { background: rgba(0, 212, 170, 0.1); color: var(--primary-color); }
+
+.category-card h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: white;
+}
+
+.category-card p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* 4. POPULAR COUNTRIES */
+.popular-countries-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.popular-country-card {
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.popular-country-img-wrapper {
+  height: 200px;
+  overflow: hidden;
+  border-radius: 19px 19px 0 0;
+}
+
+.popular-country-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.popular-country-card:hover .popular-country-img {
+  transform: scale(1.08);
+}
+
+.popular-country-body {
+  padding: 20px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.popular-country-body h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: white;
+}
+
+.popular-country-body p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.popular-country-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  align-self: flex-start;
+}
+
+/* 5. WEATHER HIGHLIGHTS */
+.weather-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.weather-highlight-card {
+  padding: 20px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.weather-hl-header h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+  line-height: 1.2;
+}
+
+.weather-hl-header span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.weather-hl-body {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.weather-hl-emoji {
+  font-size: 2.2rem;
+}
+
+.weather-hl-temp {
+  display: flex;
+  flex-direction: column;
+}
+
+.hl-temp-number {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: white;
+  line-height: 1.1;
+}
+
+.hl-temp-desc {
+  font-size: 0.75rem;
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+/* 6. FEATURED ATTRACTIONS */
+.featured-attractions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.featured-attraction-wrapper {
+  cursor: pointer;
+}
+
+.featured-attraction-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+}
+
+.feat-img-wrapper {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+  border-radius: 19px 19px 0 0;
+}
+
+.feat-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.featured-attraction-card:hover .feat-img {
+  transform: scale(1.08);
+}
+
+.feat-category {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--primary-color);
+  color: #0F172A;
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 20px;
+}
+
+.feat-body {
+  padding: 20px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1;
+}
+
+.feat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.feat-header h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.feat-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--warning-color);
+  font-weight: 600;
+  font-size: 0.8rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-color);
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.feat-location {
+  font-size: 0.82rem;
+  color: var(--secondary-color);
+  font-weight: 500;
+}
+
+.feat-desc {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 15px;
+  flex-grow: 1;
+}
+
+.feat-details-btn {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: auto;
+}
+
+/* 7. TESTIMONIALS SECTION */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.testimonial-card {
+  padding: 30px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.testimonial-text {
+  font-style: italic;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  flex-grow: 1;
+}
+
+.testimonial-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.testimonial-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.testimonial-user-info h4 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: white;
+  margin: 0;
+}
+
+.testimonial-user-info span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+/* RESPONSIVE LAYOUTS FOR HOME PAGE */
+@media (max-width: 992px) {
+  .hero-title {
+    font-size: 2.6rem;
+  }
+
+  .stats-bar-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .popular-countries-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .weather-highlights-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .featured-attractions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero-title {
+    font-size: 2.1rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .hero-cta-group {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-cta-group a {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .stats-bar-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .categories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .weather-highlights-grid {
+    grid-template-columns: 1fr;
+  }
+}

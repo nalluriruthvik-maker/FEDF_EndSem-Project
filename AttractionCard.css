@@ -1,0 +1,145 @@
+/* AttractionCard CSS Styles */
+.attraction-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.attraction-img-container {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 19px 19px 0 0;
+}
+
+.attraction-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.attraction-card:hover .attraction-img {
+  transform: scale(1.08);
+}
+
+.attraction-cat-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: var(--primary-color);
+  color: #0F172A;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.attraction-fav-toggle {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(4px);
+  border: 1px solid var(--border-color);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: var(--transition-smooth);
+}
+
+.attraction-fav-toggle:hover {
+  transform: scale(1.1);
+  background: rgba(15, 23, 42, 0.9);
+  color: var(--danger-color);
+}
+
+.attraction-fav-toggle.is-fav {
+  color: var(--danger-color);
+  background: rgba(15, 23, 42, 0.85);
+  border-color: rgba(239, 68, 68, 0.3);
+}
+
+.attraction-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  text-align: left;
+}
+
+.attraction-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.attraction-name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: white;
+  line-height: 1.3;
+}
+
+.attraction-rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--warning-color);
+  border: 1px solid var(--border-color);
+}
+
+.star-icon {
+  font-size: 0.75rem;
+}
+
+.attraction-loc {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.loc-icon {
+  color: var(--secondary-color);
+}
+
+.attraction-desc {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 20px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  flex-grow: 1;
+}
+
+.attraction-footer {
+  margin-top: auto;
+}
+
+.attraction-view-btn {
+  width: 100%;
+  justify-content: center;
+  font-size: 0.85rem;
+  padding: 8px 16px;
+}

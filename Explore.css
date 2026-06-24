@@ -1,0 +1,197 @@
+/* Explore Page Specific Styles */
+.explore-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.explore-header-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Explore Toggle Tabs */
+.explore-toggle-tabs {
+  display: inline-flex;
+  padding: 6px;
+  border-radius: 16px;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.explore-tab-btn {
+  background: none;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 12px;
+  color: var(--text-muted);
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  font-family: var(--font-family);
+  transition: var(--transition-smooth);
+}
+
+.explore-tab-btn:hover {
+  color: white;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.explore-tab-btn.active {
+  background: var(--primary-color);
+  color: #0F172A;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0, 212, 170, 0.25);
+}
+
+.tab-icon {
+  font-size: 1rem;
+}
+
+/* Controls Panel (Search & Select Filter) */
+.explore-controls-panel {
+  display: flex;
+  padding: 18px 24px;
+  gap: 20px;
+  align-items: center;
+  border-radius: 16px;
+}
+
+.explore-search-input-wrapper {
+  position: relative;
+  flex: 3;
+}
+
+.controls-search-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-dark);
+  font-size: 1rem;
+}
+
+.explore-search-bar {
+  padding-left: 44px;
+  background: rgba(15, 23, 42, 0.5);
+}
+
+.explore-filters-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+}
+
+.filters-icon {
+  font-size: 1.1rem;
+}
+
+.filter-select {
+  background: rgba(15, 23, 42, 0.5);
+  cursor: pointer;
+}
+
+.filter-select option {
+  background-color: var(--card-bg);
+  color: white;
+}
+
+/* Explore Grid Layouts */
+.explore-results-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.countries-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.attractions-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Empty State Box */
+.explore-empty-state {
+  padding: 60px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  color: var(--text-muted);
+  max-width: 500px;
+  margin: 40px auto;
+}
+
+.empty-state-icon {
+  font-size: 3.5rem;
+  color: var(--text-dark);
+  animation: bounce 2s infinite alternate;
+}
+
+@keyframes bounce {
+  from { transform: translateY(0); }
+  to { transform: translateY(-8px); }
+}
+
+.explore-empty-state h3 {
+  color: white;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.explore-empty-state p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+  .countries-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .countries-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .attractions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .explore-controls-panel {
+    flex-direction: column;
+    padding: 20px;
+    gap: 16px;
+  }
+
+  .explore-search-input-wrapper {
+    width: 100%;
+  }
+
+  .explore-filters-wrapper {
+    width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .countries-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .attractions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .explore-tab-btn {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+}

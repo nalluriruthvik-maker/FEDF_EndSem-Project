@@ -1,0 +1,478 @@
+/* Profile Dashboard Layout styling */
+.profile-dashboard-layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 32px;
+  text-align: left;
+}
+
+.profile-left-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.profile-right-col {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.profile-card {
+  padding: 30px 24px;
+}
+
+.profile-avatar-wrapper {
+  margin: 10px auto 20px;
+  width: 120px;
+  height: 120px;
+  position: relative;
+  display: inline-block;
+}
+
+.profile-large-avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid var(--primary-color);
+  object-fit: cover;
+  background: #1e293b;
+  box-shadow: 0 4px 14px rgba(0, 212, 170, 0.2);
+}
+
+.profile-name-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 4px;
+  text-align: center;
+}
+
+.profile-email-text {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.btn-edit-profile {
+  width: 100%;
+  justify-content: center;
+  font-size: 0.9rem;
+  padding: 10px;
+}
+
+/* Editing Avatar Styles */
+.edit-avatar {
+  border-radius: 50%;
+}
+
+.roll-avatar-btn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--primary-color);
+  color: #0F172A;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow-lg);
+  transition: var(--transition-smooth);
+}
+
+.roll-avatar-btn:hover {
+  transform: scale(1.1);
+}
+
+.edit-form-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.edit-save-btn {
+  flex: 1;
+  justify-content: center;
+  padding: 10px;
+  font-size: 0.9rem;
+}
+
+.edit-cancel-btn {
+  width: 44px;
+  justify-content: center;
+  padding: 0;
+}
+
+.profile-hr {
+  border: 0;
+  height: 1px;
+  background: var(--border-color);
+  margin: 24px 0;
+}
+
+/* Customize Theme selector */
+.settings-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.theme-selector-grid {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.theme-dot {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.theme-dot:hover {
+  transform: scale(1.15);
+}
+
+.theme-dot.active {
+  border-color: white;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.4);
+}
+
+.dot-cyan { background-color: #00D4AA; }
+.dot-sky { background-color: #38BDF8; }
+.dot-emerald { background-color: #10B981; }
+.dot-purple { background-color: #A78BFA; }
+
+.logout-btn-full {
+  width: 100%;
+  justify-content: center;
+  font-size: 0.9rem;
+  padding: 12px;
+}
+
+/* Recent Searches */
+.recent-searches-box {
+  padding: 24px;
+}
+
+.recent-searches-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.recent-searches-header h4 {
+  font-size: 0.95rem;
+  color: white;
+}
+
+.clear-history-btn {
+  background: none;
+  border: none;
+  color: var(--secondary-color);
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.clear-history-btn:hover {
+  text-decoration: underline;
+}
+
+.recent-searches-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.recent-search-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  transition: var(--transition-smooth);
+}
+
+.recent-search-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: var(--primary-color);
+  color: white;
+}
+
+.search-list-icon {
+  font-size: 0.75rem;
+  color: var(--text-dark);
+}
+
+/* Stats Cards Grid */
+.profile-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.stat-card {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.stat-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.stat-info h3 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: white;
+  line-height: 1.2;
+}
+
+.stat-info span {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  display: block;
+}
+
+/* Dashboard Section */
+.dashboard-section {
+  padding: 28px;
+}
+
+.dashboard-section h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.section-tab-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+}
+
+.section-tab-header h3 {
+  margin: 0;
+}
+
+.tab-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.tab-btn {
+  background: none;
+  border: 1px solid var(--border-color);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  font-family: var(--font-family);
+  transition: var(--transition-smooth);
+}
+
+.tab-btn.active {
+  background: var(--primary-color);
+  color: #0F172A;
+  border-color: var(--primary-color);
+  font-weight: 600;
+}
+
+.dashboard-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.empty-dashboard-tab {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  gap: 12px;
+  color: var(--text-muted);
+}
+
+.empty-icon {
+  font-size: 2.5rem;
+  color: var(--text-dark);
+}
+
+/* Bucket List Quick Add Form */
+.bucket-add-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.bucket-input-dest {
+  flex: 2;
+}
+
+.bucket-input-country {
+  flex: 1;
+}
+
+.bucket-add-btn {
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-size: 0.9rem;
+}
+
+.bucket-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.bucket-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  transition: var(--transition-smooth);
+}
+
+.bucket-list-item:hover {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.bucket-list-item.visited {
+  border-color: rgba(16, 185, 129, 0.2);
+  background: rgba(16, 185, 129, 0.03);
+}
+
+.bucket-list-item.visited .bucket-item-name {
+  text-decoration: line-through;
+  color: var(--text-dark);
+}
+
+.bucket-item-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  flex-grow: 1;
+}
+
+.visited-check-icon {
+  font-size: 1.25rem;
+  color: var(--text-dark);
+  transition: var(--transition-smooth);
+}
+
+.visited-check-icon.checked {
+  color: var(--success-color);
+}
+
+.bucket-item-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.bucket-item-name {
+  font-weight: 600;
+  color: white;
+  font-size: 0.95rem;
+}
+
+.bucket-item-country {
+  font-size: 0.75rem;
+}
+
+.bucket-delete-btn {
+  background: none;
+  border: none;
+  color: var(--text-dark);
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: var(--transition-smooth);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bucket-delete-btn:hover {
+  color: var(--danger-color);
+  background: rgba(239, 68, 68, 0.1);
+}
+
+/* RESPONSIVE LAYOUT FOR PROFILE PAGE */
+@media (max-width: 992px) {
+  .profile-dashboard-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .profile-stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .profile-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bucket-add-form {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .bucket-add-btn {
+    width: 100%;
+  }
+
+  .section-tab-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .tab-buttons {
+    width: 100%;
+  }
+
+  .tab-btn {
+    flex: 1;
+    text-align: center;
+  }
+}
